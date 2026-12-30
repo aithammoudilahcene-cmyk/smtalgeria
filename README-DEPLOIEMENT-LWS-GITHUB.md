@@ -29,3 +29,4 @@
 
 ## 4. Google Search Console
 Soumettez `https://www.smtalgeria.com/sitemap.xml` après validation TXT chez LWS.
+  

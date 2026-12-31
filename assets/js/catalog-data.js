@@ -17,7 +17,7 @@ window.SMT_PRODUCTS = [
     id: 'ms-300',
     category: 'dust-ms',
     badge: '5 500 m³/h · 5,5 kW',
-    image: 'assets/images/products/smt-ms350.jpg',
+    image: 'assets/images/products/smt-ms300.jpg',
     pdf: 'assets/docs/SMT-MS-Series-Fiche-Technique.pdf',
     name: {
       fr: 'Dépoussiéreur Vibratoire SMT MS-300',
@@ -149,15 +149,15 @@ window.SMT_PRODUCTS = [
     }
   },
   {
-    id: 'msp-series',
+    id: 'msp-200',
     category: 'dust-msp',
-    badge: 'Jet-Pulse · 2 500–11 000 m³/h',
-    image: 'assets/images/products/smt-factory-line.jpg',
+    badge: 'Jet-Pulse · 2 500 m³/h · 3 kW',
+    image: 'assets/images/products/smt-msp200.jpg',
     pdf: 'assets/docs/SMT-MSP-JetPulse-Fiche-Technique.pdf',
     name: {
-      fr: 'Dépoussiéreurs Jet-Pulse Série MSP (MSP-200 / 350 / 400)',
-      ar: 'أجهزة الشفط بتقنية Jet-Pulse سلسلة MSP (200 / 350 / 400)',
-      en: 'MSP Series Jet-Pulse Extractors (MSP-200 / 350 / 400)'
+      fr: 'Dépoussiéreur Jet-Pulse SMT MSP-200',
+      ar: 'جهاز الشفط بتقنية Jet-Pulse SMT MSP-200',
+      en: 'SMT MSP-200 Jet-Pulse Dust Collector'
     },
     catLabel: {
       fr: 'Série MSP · Jet-Pulse',
@@ -165,30 +165,120 @@ window.SMT_PRODUCTS = [
       en: 'MSP Series · Jet-Pulse Cleaning'
     },
     desc: {
-      fr: 'Gamme compacte à décolmatage pneumatique continu Jet-Pulse et bacs grande capacité (0,28 m³). Parfaite pour poussières fines MDF et fonctionnement intensif.',
-      ar: 'سلسلة مدمجة بتنظيف هوائي أوتوماتيكي مستمر (Jet-Pulse) وحاويات كبيرة سعة 0.28 م³، مثالية لغبار MDF الدقيق والعمل المتواصل.',
-      en: 'Compact continuous Jet-Pulse pneumatic cleaning series with large 0.28 m³ bins. Engineered for fine MDF dust and continuous shifts.'
+      fr: 'Unité compacte sur roulettes à décolmatage pneumatique Jet-Pulse (2 500 m³/h · 3 kW), 13,7 m² de filtration et 2 bacs grande capacité (0,28 m³) pour poussières fines MDF.',
+      ar: 'وحدة مدمجة بعجلات وتنظيف هوائي أوتوماتيكي Jet-Pulse بتدفق 2500 م³/ساعة (3 كيلوواط) ومساحة ترشيح 13.7 م² وحاويتين (0.28 م³) لغبار MDF الدقيق.',
+      en: 'Compact caster-mounted Jet-Pulse dust collector (2,500 m³/h · 3 kW) with 13.7 m² filtration area and 2 large 0.28 m³ bins for fine MDF dust.'
     },
     specs: {
       fr: [
-        ['MSP-200', '2 500 m³/h · 3 kW · 13,7 m² · Ø200 · 550 kg'],
-        ['MSP-350', '7 000 m³/h · 7,5 kW · 35 m² · Ø355 · 966 kg'],
-        ['MSP-400', '11 000 m³/h · 11 kW · 52 m² · Ø400 · 1 000 kg'],
-        ['Bacs / Nettoyage', '2 à 3 bacs (0,28 m³) · Jet-Pulse auto'],
+        ['Débit / Moteur', '2 500 m³/h · 3 kW (Akuple)'],
+        ['Surface filtrante', '13,7 m² · Décolmatage Jet-Pulse'],
+        ['Bacs / Ø Entrée', '2 × 0,28 m³ · Ø 200 mm'],
+        ['Dimensions / Poids', '2375 × 1100 × 2000 mm · 550 kg'],
         ['Sécurité / Bruit', 'Sprinkler + Évent explosion · 75 dB']
       ],
       ar: [
-        ['MSP-200', '2500 م³/ساعة · 3 كيلوواط · 13.7 م² · Ø200'],
-        ['MSP-350', '7000 م³/ساعة · 7.5 كيلوواط · 35 م² · Ø355'],
-        ['MSP-400', '11000 م³/ساعة · 11 كيلوواط · 52 م² · Ø400'],
-        ['الحاويات / التنظيف', '2 إلى 3 حاويات (0.28 م³) · Jet-Pulse'],
+        ['التدفق / المحرك', '2500 م³/ساعة · 3 كيلوواط (مباشر)'],
+        ['مساحة الترشيح', '13.7 م² · تنظيف هوائي Jet-Pulse'],
+        ['الحاويات / القطر', '2 × 0.28 م³ · قطر 200 مم'],
+        ['الأبعاد / الوزن', '2375 × 1100 × 2000 مم · 550 كغ'],
         ['الأمان / الضجيج', 'نظام إطفاء + صمام انفجار · 75 ديسيبل']
       ],
       en: [
-        ['MSP-200', '2,500 m³/h · 3 kW · 13.7 m² · Ø200 · 550 kg'],
-        ['MSP-350', '7,000 m³/h · 7.5 kW · 35 m² · Ø355 · 966 kg'],
-        ['MSP-400', '11,000 m³/h · 11 kW · 52 m² · Ø400 · 1,000 kg'],
-        ['Bins / Cleaning', '2 to 3 bins (0.28 m³) · Auto Jet-Pulse'],
+        ['Airflow / Motor', '2,500 m³/h · 3 kW (Direct)'],
+        ['Filter Area', '13.7 m² · Auto Jet-Pulse'],
+        ['Bins / Inlet Ø', '2 × 0.28 m³ · Ø 200 mm'],
+        ['Size / Weight', '2375 × 1100 × 2000 mm · 550 kg'],
+        ['Safety / Noise', 'Sprinkler + Explosion cover · 75 dB']
+      ]
+    }
+  },
+  {
+    id: 'msp-350',
+    category: 'dust-msp',
+    badge: 'Jet-Pulse · 7 000 m³/h · 7,5 kW',
+    image: 'assets/images/products/smt-msp350.jpg',
+    pdf: 'assets/docs/SMT-MSP-JetPulse-Fiche-Technique.pdf',
+    name: {
+      fr: 'Dépoussiéreur Jet-Pulse SMT MSP-350',
+      ar: 'جهاز الشفط بتقنية Jet-Pulse SMT MSP-350',
+      en: 'SMT MSP-350 Jet-Pulse Dust Collector'
+    },
+    catLabel: {
+      fr: 'Série MSP · Jet-Pulse',
+      ar: 'سلسلة MSP · تنظيف هوائي Jet-Pulse',
+      en: 'MSP Series · Jet-Pulse Cleaning'
+    },
+    desc: {
+      fr: 'Extracteur continu Jet-Pulse 7 000 m³/h · 7,5 kW avec 35 m² de filtration et 3 bacs de 0,28 m³. Conçu pour travail intensif en équipes sur CNC, ponceuses et plaqueuses.',
+      ar: 'جهاز شفط متواصل Jet-Pulse بتدفق 7000 م³/ساعة (7.5 كيلوواط) ومساحة ترشيح 35 م² و3 حاويات سعة 0.28 م³ للعمل الصناعي المكثف.',
+      en: 'Continuous-duty 7,000 m³/h · 7.5 kW Jet-Pulse extractor with 35 m² filter area and 3 × 0.28 m³ bins for intensive CNC, sanding and edgebanding shifts.'
+    },
+    specs: {
+      fr: [
+        ['Débit / Moteur', '7 000 m³/h · 7,5 kW (Akuple)'],
+        ['Surface filtrante', '35 m² · Décolmatage Jet-Pulse'],
+        ['Bacs / Ø Entrée', '3 × 0,28 m³ · Ø 355 mm'],
+        ['Dimensions / Poids', '3260 × 1100 × 2500 mm · 966 kg'],
+        ['Sécurité / Bruit', 'Sprinkler + Évent explosion · 75 dB']
+      ],
+      ar: [
+        ['التدفق / المحرك', '7000 م³/ساعة · 7.5 كيلوواط (مباشر)'],
+        ['مساحة الترشيح', '35 م² · تنظيف هوائي Jet-Pulse'],
+        ['الحاويات / القطر', '3 × 0.28 م³ · قطر 355 مم'],
+        ['الأبعاد / الوزن', '3260 × 1100 × 2500 مم · 966 كغ'],
+        ['الأمان / الضجيج', 'نظام إطفاء + صمام انفجار · 75 ديسيبل']
+      ],
+      en: [
+        ['Airflow / Motor', '7,000 m³/h · 7.5 kW (Direct)'],
+        ['Filter Area', '35 m² · Auto Jet-Pulse'],
+        ['Bins / Inlet Ø', '3 × 0.28 m³ · Ø 355 mm'],
+        ['Size / Weight', '3260 × 1100 × 2500 mm · 966 kg'],
+        ['Safety / Noise', 'Sprinkler + Explosion cover · 75 dB']
+      ]
+    }
+  },
+  {
+    id: 'msp-400',
+    category: 'dust-msp',
+    badge: 'Jet-Pulse · 11 000 m³/h · 11 kW',
+    image: 'assets/images/products/smt-msp400.jpg',
+    pdf: 'assets/docs/SMT-MSP-JetPulse-Fiche-Technique.pdf',
+    name: {
+      fr: 'Dépoussiéreur Jet-Pulse SMT MSP-400',
+      ar: 'جهاز الشفط بتقنية Jet-Pulse SMT MSP-400',
+      en: 'SMT MSP-400 Jet-Pulse Dust Collector'
+    },
+    catLabel: {
+      fr: 'Série MSP · Jet-Pulse',
+      ar: 'سلسلة MSP · تنظيف هوائي Jet-Pulse',
+      en: 'MSP Series · Jet-Pulse Cleaning'
+    },
+    desc: {
+      fr: 'Modèle haute performance Jet-Pulse 11 000 m³/h · 11 kW avec 52 m² de filtration continue, 3 bacs mobiles de 0,28 m³ et décolmatage pneumatique sans arrêt de production.',
+      ar: 'موديل عالي الأداء بتقنية Jet-Pulse بتدفق 11000 م³/ساعة (11 كيلوواط) ومساحة ترشيح 52 م² و3 حاويات متحركة (0.28 م³) للتنظيف المستمر دون توقف.',
+      en: 'High-performance 11,000 m³/h · 11 kW Jet-Pulse collector featuring 52 m² continuous filtration, 3 × 0.28 m³ bins and non-stop pneumatic cleaning.'
+    },
+    specs: {
+      fr: [
+        ['Débit / Moteur', '11 000 m³/h · 11 kW (Akuple)'],
+        ['Surface filtrante', '52 m² · Décolmatage Jet-Pulse'],
+        ['Bacs / Ø Entrée', '3 × 0,28 m³ · Ø 400 mm'],
+        ['Dimensions / Poids', '3355 × 1100 × 2450 mm · 1 000 kg'],
+        ['Sécurité / Bruit', 'Sprinkler + Évent explosion · 75 dB']
+      ],
+      ar: [
+        ['التدفق / المحرك', '11000 م³/ساعة · 11 كيلوواط (مباشر)'],
+        ['مساحة الترشيح', '52 م² · تنظيف هوائي Jet-Pulse'],
+        ['الحاويات / القطر', '3 × 0.28 م³ · قطر 400 مم'],
+        ['الأبعاد / الوزن', '3355 × 1100 × 2450 مم · 1000 كغ'],
+        ['الأمان / الضجيج', 'نظام إطفاء + صمام انفجار · 75 ديسيبل']
+      ],
+      en: [
+        ['Airflow / Motor', '11,000 m³/h · 11 kW (Direct)'],
+        ['Filter Area', '52 m² · Auto Jet-Pulse'],
+        ['Bins / Inlet Ø', '3 × 0.28 m³ · Ø 400 mm'],
+        ['Size / Weight', '3355 × 1100 × 2450 mm · 1,000 kg'],
         ['Safety / Noise', 'Sprinkler + Explosion cover · 75 dB']
       ]
     }
@@ -197,7 +287,7 @@ window.SMT_PRODUCTS = [
     id: 'snf-central',
     category: 'dust-central',
     badge: '26 000 à 130 000 m³/h',
-    image: 'assets/images/products/smt-central-silo-1.jpg',
+    image: 'assets/images/products/smt-snf30.jpg',
     pdf: 'assets/docs/SMT-SNF-SWF-Centrales-Fiche-Technique.pdf',
     name: {
       fr: 'Centrales d’Aspiration Vibratoires Série SNF (SNF-30 à SNF-150)',
@@ -242,7 +332,7 @@ window.SMT_PRODUCTS = [
     id: 'swf-central',
     category: 'dust-central',
     badge: 'Jet-Pulse · 26k–130k m³/h',
-    image: 'assets/images/products/smt-central-silo-2.jpg',
+    image: 'assets/images/products/smt-swf30.jpg',
     pdf: 'assets/docs/SMT-SNF-SWF-Centrales-Fiche-Technique.pdf',
     name: {
       fr: 'Centrales d’Aspiration Jet-Pulse Série SWF (SWF-30 à SWF-150)',
@@ -378,6 +468,7 @@ window.SMT_PRODUCTS = [
     category: 'piping',
     badge: 'Accessoires Galvanisés',
     image: 'assets/images/products/smt-galvanized-accessories-1.jpg',
+    mediaFit: 'cover',
     pdf: 'assets/docs/SMT-Catalogue-General-Algerie.pdf',
     name: {
       fr: 'Accessoires Galvanisés, Vannes Automatiques & Tuyauterie',
@@ -468,6 +559,7 @@ window.SMT_PRODUCTS = [
     category: 'compressor',
     badge: 'Station Clé en Main',
     image: 'assets/images/products/smt-air-station.jpg',
+    mediaFit: 'cover',
     pdf: 'assets/docs/SMT-DHF-PM-Compresseurs-Fiche-Technique.pdf',
     name: {
       fr: 'Station Complète d’Air Comprimé (Compresseur + Sécheur + Cuve)',
@@ -515,7 +607,7 @@ window.SMT_VIDEOS = [
     id: 'video-ms400',
     type: 'mp4',
     src: 'assets/videos/smt-ms400-demo.mp4',
-    poster: 'assets/images/products/smt-ms400.jpg',
+    poster: 'assets/images/products/smt-ms400-video-poster.jpg',
     title: {
       fr: 'Démonstration Atelier : SMT MS-400 & Réseau Automatique',
       ar: 'عرض ميداني: جهاز SMT MS-400 وشبكة الصمامات الأوتوماتيكية',

@@ -57,9 +57,10 @@
     const specs = p.specs[currentLang] || p.specs.fr;
     const specsHtml = specs.map((row) => '<li><span>' + row[0] + '</span><strong>' + row[1] + '</strong></li>').join('');
 
+    const mediaClass = 'product-card__media' + (p.mediaFit === 'cover' ? ' product-card__media--cover' : '');
     return (
       '<article class="product-card" data-category="' + p.category + '">' +
-        '<div class="product-card__media">' +
+        '<div class="' + mediaClass + '">' +
           '<img src="' + p.image + '" alt="' + name + '" loading="lazy">' +
           '<span class="product-card__badge">' + p.badge + '</span>' +
         '</div>' +
